@@ -1,5 +1,23 @@
 ### WELCOME TO E-COMMERCE JOINMART
+Toko Joint Mart adalah toko yang menjual berbagai jenis keperluan sehari-hari, seperti beras, gula, minyak dan olahan makanan lainnya. System penjualan secara online berlaku di toko ini, yaitu melakukan penjualan dengan cara pencatatan secara online menggunakan Bahasa pemrograman HTML, CSS, PHP dan Database yang digunakan adalah MySQL. Dengan system tersebut selain dapat meminimalisir kesalahan, hal ini juga dapat mempermudah konsumen tanpa harus keluar rumah untuk membeli berbagai jenis keperluan sehari-hari.
 
+##### **Analisis fungsionalitas**
+
+Kebutuhan fungsional merupakan pernyataan pelayanan sistem yang harus disediakan, bagaimana sistem bereaksi pada input tertentu dan bagaimana perilaku sistem pada situasi tertentu. Kebutuhan fungsional yang digunakan pada sistem penjualan berbasis online pada toko JOINT MART yaitu:
+1.	Sistem dapat mengelola data pelanggan
+2.	Sistem dapat mengelola data barang
+3.	Sistem dapat mengelola data penjualan
+4.	Sistem dapat mengelola data pembelian
+
+##### **Analisis Non Fungsionalitas**
+1.	Sistem dapat dijalankan oleh beberapa software web browser diantaranya google chrome, opera dan lain sebagainya
+2.	Sistem dapat menampilkan informasi pembelian
+3.	Sistem dapat diakses menggunakan laptop
+4.	Sistem memiliki tampilan yang mudah dipahami
+5.	Sistem memiliki database yang memadai
+6.	Sistem dapat dioperasikan dengan baik sesuai fitur-fitur yang ada
+
+##### **HASIL IMPEMENTASI**
 * **Halaman Home**
  
 > Penjelasan: halaman home menampilkan produk terbaru yan dapat dibeli oleh pembeli, halaman ini merupakan halaman utama yang dapat diakses user ketika ingin membeli barang di toko jointmart. Di halaman home juga menyedikan fitur pencarian untuk memudahkan pembeli dalam mencari produk dengan cepat. Selain hal tersebut, setiap produk di fasilitasi dengan tombol detail yang mana pembeli dapat melihat keterangan dari produk yang dijual.
