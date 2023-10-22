@@ -1,14 +1,18 @@
 Welcome to the E-commerce JoinMart
 * **Halaman Home**
+
 Penjelasan: halaman home menampilkan produk terbaru yan dapat dibeli oleh pembeli, halaman ini merupakan halaman utama yang dapat diakses user ketika ingin membeli barang di toko jointmart. Di halaman home juga menyedikan fitur pencarian untuk memudahkan pembeli dalam mencari produk dengan cepat. Selain hal tersebut, setiap produk di fasilitasi dengan tombol detail yang mana pembeli dapat melihat keterangan dari produk yang dijual.
 
 * **Fitur pencarian**
+
 Penjelasan: dengan fitur ini user dapat dengan mudah mencari produk yang dinginkan.
 
 * **Halaman detail produk**
+
 Penjelasan : halaman ini merupakan penjelas dari produk disini user dapat memasukkan berapa jumlah produk yang mau dibeli
 
 *** Halaman Daftar**
+
 Penjelasan : halaman daftar digunakan untuk user yang belum memiliki akun dan berkeinginan untuk membeli produk di system informasi toko joinmart. User baru dapat meinputkan nama, email, password, alamat dan nomor hp untuk didaftarkan ke sistem informasi toko joinmart. Setelah berhasil daftar maka akan dialihkan ke halaman login untuk proses login.
 
 *** Halaman login pelanggan**
