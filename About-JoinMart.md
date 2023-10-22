@@ -1,9 +1,7 @@
 Welcome to the E-commerce JoinMart
 * **Halaman Home**
 
-
-***
-Penjelasan: halaman home menampilkan produk terbaru yan dapat dibeli oleh pembeli, halaman ini merupakan halaman utama yang dapat diakses user ketika ingin membeli barang di toko jointmart. Di halaman home juga menyedikan fitur pencarian untuk memudahkan pembeli dalam mencari produk dengan cepat. Selain hal tersebut, setiap produk di fasilitasi dengan tombol detail yang mana pembeli dapat melihat keterangan dari produk yang dijual.
+> Penjelasan: halaman home menampilkan produk terbaru yan dapat dibeli oleh pembeli, halaman ini merupakan halaman utama yang dapat diakses user ketika ingin membeli barang di toko jointmart. Di halaman home juga menyedikan fitur pencarian untuk memudahkan pembeli dalam mencari produk dengan cepat. Selain hal tersebut, setiap produk di fasilitasi dengan tombol detail yang mana pembeli dapat melihat keterangan dari produk yang dijual.
 
 * **Fitur pencarian**
 
